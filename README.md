@@ -47,6 +47,7 @@ Interested in applying data-driven insights to real-world problems, while studyi
 ![React](https://img.shields.io/badge/React-81C784?style=flat-square&logo=react&logoColor=555555)
 ![Flutter](https://img.shields.io/badge/Flutter-A5D6A7?style=flat-square&logo=flutter&logoColor=555555)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-DCEDC8?style=flat-square&logo=springboot&logoColor=555555)
+![FastAPI](https://img.shields.io/badge/FastAPI-C8E6C9?style=flat-square&logo=fastapi&logoColor=555555)
 
 **Game Engine**
 
